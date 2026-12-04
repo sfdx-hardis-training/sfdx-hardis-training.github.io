@@ -1,0 +1,36 @@
+{
+  "recipient": "VisalSFDC",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-04",
+      "issuedAt": "2026-12-04T18:05:32Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/VisalSFDC/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/457"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/ovisal1-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "ovisal1",
+  "name": "OU Visal",
+  "trailblazerName": "OU Visal"
+}
