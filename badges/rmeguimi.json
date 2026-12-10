@@ -1,0 +1,36 @@
+{
+  "recipient": "KaspOu",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-09",
+      "issuedAt": "2026-12-09T15:00:03Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/KaspOu/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/469"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/rmeguimi-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "rmeguimi",
+  "name": "Ryad MEGUIMI",
+  "trailblazerName": "Ryad MEGUIMI"
+}

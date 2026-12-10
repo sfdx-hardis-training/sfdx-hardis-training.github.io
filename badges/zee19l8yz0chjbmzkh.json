@@ -1,0 +1,36 @@
+{
+  "recipient": "Coop-Starkey",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-03",
+      "issuedAt": "2026-12-03T19:31:32Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/Coop-Starkey/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/454"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/zee19l8yz0chjbmzkh-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "zee19l8yz0chjbmzkh",
+  "name": "Coop-Starkey",
+  "trailblazerName": null
+}
