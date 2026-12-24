@@ -1,0 +1,36 @@
+{
+  "recipient": "gupta-sandeep",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-16",
+      "issuedAt": "2026-12-16T19:19:53Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/gupta-sandeep/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/479"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/gupta-sandeep-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "gupta-sandeep",
+  "name": "Sandeep Gupta",
+  "trailblazerName": "Sandeep Gupta"
+}
