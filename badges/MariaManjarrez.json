@@ -1,0 +1,36 @@
+{
+  "recipient": "MariaManja",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-29",
+      "issuedAt": "2026-12-29T17:56:42Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/MariaManja/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/506"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/MariaManjarrez-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "MariaManjarrez",
+  "name": "María Itzel Manjarrez Cajigal",
+  "trailblazerName": "María Itzel Manjarrez Cajigal"
+}

@@ -1,0 +1,36 @@
+{
+  "recipient": "Jiggy89",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-28",
+      "issuedAt": "2026-12-28T11:40:10Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/Jiggy89/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/501"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/rrjaq7475nozwq0sro-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "rrjaq7475nozwq0sro",
+  "name": "Enguerran Mirot",
+  "trailblazerName": "Enguerran Mirot"
+}

@@ -1,0 +1,36 @@
+{
+  "recipient": "Marouane-belakoul",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-31",
+      "issuedAt": "2026-12-31T03:36:19Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/Marouane-belakoul/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/511"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/mbelakoul-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "mbelakoul",
+  "name": "marouane belakoul☁",
+  "trailblazerName": "marouane belakoul☁"
+}

@@ -1,0 +1,36 @@
+{
+  "recipient": "juanjoseartes",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 2,
+      "name": "sfdx-hardis Contributor Advanced",
+      "description": "Solves deployment errors, declares deployment actions, resolves conflicts.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-30",
+      "issuedAt": "2026-12-30T13:24:50Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/juanjoseartes/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/508"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/juanjoseartes-level-2.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-2.svg",
+      "superbadge": false,
+      "checksPassed": 23,
+      "checksTotal": 23
+    }
+  ],
+  "trailblazer": "juanjoseartes",
+  "name": "Juan José Artés Almenar",
+  "trailblazerName": "Juan José Artés Almenar"
+}

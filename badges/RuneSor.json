@@ -1,0 +1,36 @@
+{
+  "recipient": "RuneSor",
+  "badges": [
+    {
+      "type": "Achievement",
+      "level": 1,
+      "name": "sfdx-hardis Contributor Basics",
+      "description": "Delivers a User Story through a Pull Request, end to end.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-29",
+      "issuedAt": "2026-12-29T18:29:53Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/RuneSor/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/507"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/RuneSor-level-1.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-1.svg",
+      "superbadge": false,
+      "checksPassed": 9,
+      "checksTotal": 9
+    }
+  ],
+  "trailblazer": "RuneSor",
+  "name": "Rune Sorensen",
+  "trailblazerName": "Rune Sorensen"
+}
